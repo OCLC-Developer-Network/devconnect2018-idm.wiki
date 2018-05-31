@@ -9,5 +9,4 @@
 9. Views
 10. Route using a Model
 11. Catching Errors
-12. Catching Errors
-13. Testing Basics
+12. Testing Basics
