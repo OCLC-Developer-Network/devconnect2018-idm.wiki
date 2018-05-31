@@ -1,5 +1,5 @@
 1. [Preparing for the Workshop](Preparing-for-the-Workshop)
-2. [Setting Up Your Project & Version Control](Setting-Up-Your-Project-&-Version-Control)
+2. [Getting Started with Git](Getting-Started-with-Git)
 3. [Project Overview](Project-Overview)
 4. [Dependency Management](Dependency-Management)
 5. [MVC Project Organization](MVC-Project-Organization)
