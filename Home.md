@@ -1,6 +1,6 @@
 # Get your early access pass to the new WorldShare Identity Management API
 
-1. [Preparing for the Workshop](Preparing-for-the-Workshop]
+1. [Preparing for the Workshop](Preparing-for-the-Workshop)
 2. [Setting Up Your Project & Version Control](Setting-Up-Your-Project-&-Version-Control)
 3. [Project Overview](Project-Overview)
 4. [Dependency Management](Dependency-Management)
