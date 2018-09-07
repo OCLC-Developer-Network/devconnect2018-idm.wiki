@@ -1,4 +1,4 @@
-1. [Preparing for the Workshop](Preparing-for-the-Workshop)
+1. [Preparing for the Tutorial](Preparing-for-the-Workshop)
 2. [Getting Started with Git](Getting-Started-with-Git)
 3. [Project Overview](Project-Overview)
 4. [Dependency Management](Dependency-Management)
