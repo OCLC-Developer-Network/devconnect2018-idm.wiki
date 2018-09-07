@@ -14,7 +14,7 @@ Contains:
 Authorization: Bearer tk_OYjTRZi6ApHE7FWXo7XtYkWeDLvprIMDTu0O,
     principalID="{built-in-principal-id}",
     principalIDNS="urn:oclc:wms:da"
-
+```
 ## Search for a user by external ID
 
 **Request URL:**
@@ -31,6 +31,7 @@ Contains:
 Authorization: Bearer tk_OYjTRZi6ApHE7FWXo7XtYkWeDLvprIMDTu0O,
     principalID="{built-in-principal-id}",
     principalIDNS="urn:oclc:wms:da"
+```
 
 **HTTP Content-Type Header**
 
@@ -63,3 +64,4 @@ Contains:
 Authorization: Bearer tk_OYjTRZi6ApHE7FWXo7XtYkWeDLvprIMDTu0O,
     principalID="{built-in-principal-id}",
     principalIDNS="urn:oclc:wms:da"
+```
