@@ -1,6 +1,10 @@
 # Get your early access pass to the new WorldShare Identity Management API
 
-1. [Preparing for the Workshop](Preparing-for-the-Workshop)
+## [Example Requests](Examples)
+
+## Demonstration Application Tutorial
+
+1. [Preparing for the Tutorial](Preparing-for-the-Tutorial)
 2. [Getting Started with Git](Getting-Started-with-Git)
 3. [Project Overview](Project-Overview)
 4. [Dependency Management](Dependency-Management)
